@@ -1,11 +1,11 @@
 {
-    "name": "rainwater_calculator",
-    "short_name": "rainwater_calculator",
+    "name": "Smart Shopping Comparator",
+    "short_name": "Smart Shopping",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Smart Shopping Comparator — compare product prices per unit effortlessly.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

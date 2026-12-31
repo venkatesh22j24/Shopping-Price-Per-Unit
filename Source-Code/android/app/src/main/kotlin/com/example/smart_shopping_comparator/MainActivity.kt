@@ -1,4 +1,4 @@
-package com.example.rainwater_calculator
+package com.example.smart_shopping_comparator
 
 import io.flutter.embedding.android.FlutterActivity
 

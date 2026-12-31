@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'core/app_info.dart';
 import 'routes/app_routes.dart';
 import 'screens/home_screen.dart';
 import 'theme/app_theme.dart';
@@ -10,7 +11,7 @@ class SmartShoppingComparatorApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'smart_shopping_comparator',
+      title: AppInfo.appName,
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light,
       darkTheme: AppTheme.dark,
