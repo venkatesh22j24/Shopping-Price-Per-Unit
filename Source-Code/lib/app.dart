@@ -16,9 +16,7 @@ class SmartShoppingComparatorApp extends StatelessWidget {
       darkTheme: AppTheme.dark,
       themeMode: ThemeMode.system,
       initialRoute: AppRoutes.home,
-      routes: {
-        AppRoutes.home: (_) => const HomeScreen(),
-      },
+      routes: {AppRoutes.home: (_) => const HomeScreen()},
     );
   }
 }

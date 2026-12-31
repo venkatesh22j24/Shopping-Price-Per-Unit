@@ -9,9 +9,7 @@ class HomeScreen extends StatelessWidget {
     final textTheme = Theme.of(context).textTheme;
 
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('smart_shopping_comparator'),
-      ),
+      appBar: AppBar(title: const Text('smart_shopping_comparator')),
       body: SafeArea(
         child: Center(
           child: Padding(
